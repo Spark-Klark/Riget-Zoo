@@ -4,6 +4,21 @@
 
 <p><strong>Selected Date:</strong> {{ date }}</p>
 <p>Your booking has been saved to your account.</p>
+<p><strong>Number of selected people:</strong> {{ people }}</p>
+
+<p>Adults: <strong>{{ adults }} x £{{ adultCost }} =
+£{{ totalAdultCost }}</strong></p>
+<p>Children: <strong>{{ children }} x £{{ childCost }} =
+£{{ totalChildCost }}</strong></p>
+<p>Students: <strong>{{ students }} x £{{ StudentCost }} = 
+£{{ totalStudentCost }}</strong></p>
+
+
+<p>TOTAL: <strong>£{{ totalCost }}</strong></p>
 
 <a href="/my-bookings">View your bookings</a>
+
+<a href="/cancel-bookings">Cancel your bookings</a>
+
+<a href="/booking">Total</a>
 {% endblock %}
